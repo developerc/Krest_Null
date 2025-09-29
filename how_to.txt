@@ -1,0 +1,10 @@
+https://ebitengine.org/en/documents/install.html?os=linux#Installing_dependencies
+https://github.com/hajimehoshi/ebiten
+Installing dependencies
+Debian / Ubuntu
+sudo apt install libc6-dev libgl1-mesa-dev libxcursor-dev libxi-dev libxinerama-dev libxrandr-dev libxxf86vm-dev libasound2-dev pkg-config
+Confirming your environment
+You can check whether you have a correct environment by executing an example:
+go run github.com/hajimehoshi/ebiten/v2/examples/rotate@latest
+
+gox -osarch="linux/amd64" ./... 
