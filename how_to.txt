@@ -1,5 +1,6 @@
 https://ebitengine.org/en/documents/install.html?os=linux#Installing_dependencies
 https://github.com/hajimehoshi/ebiten
+https://rutube.ru/video/29ce9d2380b8b8c13fe6344254bf2780/
 Installing dependencies
 Debian / Ubuntu
 sudo apt install libc6-dev libgl1-mesa-dev libxcursor-dev libxi-dev libxinerama-dev libxrandr-dev libxxf86vm-dev libasound2-dev pkg-config
